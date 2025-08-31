@@ -1,0 +1,13 @@
+          GIT AND VERSION
+          
+Git is a tool to track changes in code and collaborate with others.
+
+while 
+
+Version is a specific release or iteration of something ( like software and document
+
+   GIT
+   .branching and merging
+     
+     VERSION
+     .version control strategies 
